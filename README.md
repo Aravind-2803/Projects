@@ -56,6 +56,98 @@ The application provides separate interfaces for **students and vendors**, allow
 
 ---
 
+## 💾 Database
+
+- SmartCEG uses SQLite as its database system.
+
+- The Database module contains the database-management implementation, including:
+
+- databasemanager.cpp
+- databasemanager.h
+- Qt SQL integration
+- SQLite database connectivity
+
+- The repository's database documentation also identifies SQLite as the database used by the project.
+
+---
+
+## 🖥️ User Interface
+
+- The application uses the Qt Framework to create its graphical user interface.
+
+- Qt Designer .ui files are used for designing the different application windows, while C++ source and header files implement their functionality.
+
+- The Login Window, for example, contains:
+
+- logindialog.cpp
+- logindialog.h
+- logindialog.ui
+
+---
+
+### 📦 Installation & Setup
+# Prerequisites
+
+- Make sure the following are installed:
+
+- Qt
+- Qt Creator
+- C++ Compiler
+- SQLite / Qt SQL module
+- Steps
+- Clone the repository:
+- git clone https://github.com/Aravind-2803/SmartCEG.git
+- Open Qt Creator.
+- Open the project file:
+- CEG_SQUARE.pro
+- Configure the appropriate C++ kit/compiler.
+- Build the project.
+- Run the application.
+
+---
+
+### 📸 Application Modules
+
+- The project is divided into the following major components:
+
+- Login Window – Handles user authentication.
+- Main Window – Provides the primary application interface.
+- Student Window – Provides student-side food ordering functionality.
+- Vendor Window – Provides vendor-side food and order management.
+- Database – Handles persistent application data.
+
+---
+
+### 🎯 Objectives
+
+- The main objectives of SmartCEG are:
+
+- To digitize the college canteen ordering process.
+- To reduce manual food-ordering procedures.
+- To provide a convenient ordering interface for students.
+- To help vendors manage food items and orders efficiently.
+- To maintain application data using a structured database.
+- To demonstrate practical implementation of C++, Qt, GUI development, and database connectivity.
+
+---
+
+### 🔮 Future Enhancements
+
+- Possible future improvements include:
+
+- Online payment integration
+- Order tracking
+- Order history
+- Push notifications
+- QR-code based ordering
+- Real-time order status
+- Multiple canteen support
+- Admin dashboard
+- Sales and order analytics
+- Cloud database integration
+- Mobile application
+
+
 ## 🏗️ Project Structure
 
 ```text
@@ -92,6 +184,7 @@ SmartCEG/
 
 
 
+
 ⚙️Work Flow
               ┌─────────────────┐
               │    SmartCEG      │
@@ -110,91 +203,6 @@ SmartCEG/
                        │
                        ▼
                 SQLite Database
-
-💾 Database
-
-SmartCEG uses SQLite as its database system.
-
-The Database module contains the database-management implementation, including:
-
-databasemanager.cpp
-databasemanager.h
-Qt SQL integration
-SQLite database connectivity
-
-The repository's database documentation also identifies SQLite as the database used by the project.
-
-🖥️ User Interface
-
-The application uses the Qt Framework to create its graphical user interface.
-
-Qt Designer .ui files are used for designing the different application windows, while C++ source and header files implement their functionality.
-
-The Login Window, for example, contains:
-
-logindialog.cpp
-logindialog.h
-logindialog.ui
-
-
-📦 Installation & Setup
-Prerequisites
-
-Make sure the following are installed:
-
-Qt
-Qt Creator
-C++ Compiler
-SQLite / Qt SQL module
-Steps
-Clone the repository:
-git clone https://github.com/Aravind-2803/SmartCEG.git
-Open Qt Creator.
-Open the project file:
-CEG_SQUARE.pro
-Configure the appropriate C++ kit/compiler.
-Build the project.
-Run the application.
-
-
-📸 Application Modules
-
-The project is divided into the following major components:
-
-Login Window – Handles user authentication.
-Main Window – Provides the primary application interface.
-Student Window – Provides student-side food ordering functionality.
-Vendor Window – Provides vendor-side food and order management.
-Database – Handles persistent application data.
-
-
-🎯 Objectives
-
-The main objectives of SmartCEG are:
-
-To digitize the college canteen ordering process.
-To reduce manual food-ordering procedures.
-To provide a convenient ordering interface for students.
-To help vendors manage food items and orders efficiently.
-To maintain application data using a structured database.
-To demonstrate practical implementation of C++, Qt, GUI development, and database connectivity.
-
-
-🔮 Future Enhancements
-
-Possible future improvements include:
-
-Online payment integration
-Order tracking
-Order history
-Push notifications
-QR-code based ordering
-Real-time order status
-Multiple canteen support
-Admin dashboard
-Sales and order analytics
-Cloud database integration
-Mobile application
 
 
 👨‍💻 Developer
