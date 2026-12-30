@@ -211,7 +211,15 @@ SmartCEG/
 
 **Aravind**
 - GitHub: [Aravind-2803](https://github.com/Aravind-2803/Laundry-Management-System)
-- Email: aravindv2803@gmail.com
+- Email : aravindv2803@gmail.com
+
+**Shesha**
+- GitHub:
+- Email : 
+
+**Vetri Selvan**
+- GitHub: 
+- Email :
 ---
 
 ## 🙏 Acknowledgments
