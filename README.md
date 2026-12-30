@@ -146,7 +146,7 @@ The application provides separate interfaces for **students and vendors**, allow
 - Sales and order analytics
 - Cloud database integration
 - Mobile application
-
+---
 
 ## 🏗️ Project Structure
 
@@ -181,11 +181,11 @@ SmartCEG/
 ├── main.cpp
 ├── CEG_SQUARE - PROJECT REVIEW.pdf
 └── README.md
+```
+---
 
-
-
-
-⚙️Work Flow
+## ⚙️Work Flow
+```
               ┌─────────────────┐
               │    SmartCEG      │
               │   Login Window   │
@@ -204,11 +204,24 @@ SmartCEG/
                        ▼
                 SQLite Database
 
+```
+---
 
-👨‍💻 Developer
+## 👨‍💻 Developer
 
-Aravind
+**Aravind**
+- GitHub: [Aravind-2803](https://github.com/Aravind-2803/Laundry-Management-System)
+- Email: aravindv2803@gmail.com
+---
 
-College of Engineering, Guindy
-Anna University, Chennai
+## 🙏 Acknowledgments
 
+- Built with ❤️ using C++.
+- Icons and emojis for visual indicators.
+- Inspired by real-world tournament management workflows.
+
+---
+
+<p align="center"> 
+  <b>⭐ If you found this project helpful, please give it a star! ⭐</b> 
+</p> 
